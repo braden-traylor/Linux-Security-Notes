@@ -5,5 +5,5 @@ The idea is that by describing these concepts and how I learned them it will hel
 No solutions, flags, or passwords included in these notes.
 
 Tools used so far:
-SSH/SCP, nmap, necat, OpenSSL, Kali Linux in VMware
+SSH/SCP, nmap, netcat, OpenSSL, Kali Linux in VMware
 
